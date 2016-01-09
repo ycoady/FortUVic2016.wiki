@@ -11,7 +11,7 @@ What is the README.md and Wiki all about?
 
 In addition to our UVic sanctioned Learning Management System, we will have this open repository to share content, code and videos!  Note that this video shows how to get access to this video... WOW!  ha! :)  
 
-###[Video 1: "hello world" in HTML?](https://youtu.be/I9lKUJxjKa8?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+###[Video 1: "hello world" in HTML?](https://youtu.be/I9lKUJxjKa8?list=PLP0MTopvRtxCrBSJJroBxtGKu6QRP3ZP3)
 What do we _really_ mean by "Hello World" these days?  
 
 Yes, the content does SAY "hello world", but the world cannot see it (yet!) :)  In this video we use an editor to _generate_ html tags for us and save a local file.  We open the file in the browser, and use developer tools to view the contents.  Bottom line: files can be locally viewed, but unless they are offered up on an available Web Server, no one *else* can see them!
