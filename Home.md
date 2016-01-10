@@ -1,6 +1,6 @@
 #Welcome to the FortUVic2016 wiki!
 
-##[Our playlist on YouTube!]()
+##[Our playlist on YouTube!](https://www.youtube.com/playlist?list=PLP0MTopvRtxCrBSJJroBxtGKu6QRP3ZP3)
 This list will continue to grow!  These short videos provide examples of using some of the tools that are actively used in agile practices and collaborative workflows in software development today! 
 
 ---
